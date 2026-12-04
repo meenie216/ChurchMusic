@@ -2,6 +2,27 @@
 
 ## This week
 
+* Rejoice (2013)
+  * 05 Dec 2026
+  * 25 Oct 2025
+
+* Lord I Need You
+  * 05 Dec 2026
+  * 02 May 2026
+  * 07 Feb 2026
+  * 24 Jan 2026
+
+* Apostles' Creed ()
+  * 05 Dec 2026
+  * 15 Aug 2026
+  * 18 Jul 2026
+  * 06 Jun 2026
+  * 11 Apr 2026
+  * 07 Mar 2026
+  * 21 Feb 2026
+
+## Previously
+
 * Amazing Grace (My Chains are Gone) (2006)
   * 28 Nov 2026
   * 08 Aug 2026
@@ -22,8 +43,6 @@
   * 28 Nov 2026
   * 27 Jun 2026
   * 25 Apr 2021
-
-## Previously
 
 * Blessed Be Your Name
   * 21 Nov 2026
@@ -169,21 +188,6 @@
   * 15 Aug 2026
   * 04 Jun 2022
 
-* Apostles' Creed ()
-  * 15 Aug 2026
-  * 18 Jul 2026
-  * 06 Jun 2026
-  * 11 Apr 2026
-  * 07 Mar 2026
-  * 21 Feb 2026
-
-* Apostles' Creed ()
-  * 18 Jul 2026
-  * 06 Jun 2026
-  * 11 Apr 2026
-  * 07 Mar 2026
-  * 21 Feb 2026
-
 * In His Name (2010) — CCLI #5881350
   * 04 Jul 2026
   * 14 Feb 2026
@@ -195,11 +199,6 @@
 * Just As I Am
   * 22 May 2026
   * 09 Aug 2025
-
-* Lord I Need You
-  * 02 May 2026
-  * 07 Feb 2026
-  * 24 Jan 2026
 
 * Jerusalem (2014)
   * 04 Apr 2026
@@ -246,12 +245,6 @@
 * The Chorus of the Saved (Trevor Hodge, 2015) — CCLI #7027770
   * 20 Jun 2026
   * 08 Nov 2025
-
-* Rejoice (2013)
-  * 25 Oct 2025
-  
-* Come As You Are (2014)
-  * 04 Oct 2025
 
 * O Come to the Altar (2015)
   * 13 Sep 2025
@@ -302,3 +295,4 @@
 * And Can It Be
 
 * *All Glory be to Christ*
+
