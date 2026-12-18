@@ -2,6 +2,26 @@
 
 ## This week
 
+* His Glory And My Good (2024)
+  * 19 Dec 2026
+  * 14 Nov 2026
+  * 12 Sep 2026
+  * 08 Aug 2026
+  * 04 Jul 2026
+  * 30 May 2026
+  * 25 Apr 2026
+  * 28 Mar 2026
+  * 28 Feb 2026
+  * 14 Feb 2026
+
+* 10,000 Reasons (2011)
+  * 19 Dec 2026
+  * 07 Nov 2026
+  * 01 Aug 2026
+  * 07 Feb 2026
+
+## Previously
+
 * Rejoice (2013)
   * 05 Dec 2026
   * 25 Oct 2025
@@ -20,8 +40,6 @@
   * 11 Apr 2026
   * 07 Mar 2026
   * 21 Feb 2026
-
-## Previously
 
 * Amazing Grace (My Chains are Gone) (2006)
   * 28 Nov 2026
@@ -63,17 +81,6 @@
   * 21 Nov 2026
   * 07 Nov 2026
 
-* His Glory And My Good (2024)
-  * 14 Nov 2026
-  * 12 Sep 2026
-  * 08 Aug 2026
-  * 04 Jul 2026
-  * 30 May 2026
-  * 25 Apr 2026
-  * 28 Mar 2026
-  * 28 Feb 2026
-  * 14 Feb 2026
-
 * Only A Holy God (2016)
   * 14 Nov 2026
   * 01 Aug 2026
@@ -90,11 +97,6 @@
 * Ancient of Days (Sadler & Harvill, 1992) — CCLI #798108
   * 07 Nov 2026
   * 29 Nov 2025
-
-* 10,000 Reasons (2011)
-  * 07 Nov 2026
-  * 01 Aug 2026
-  * 07 Feb 2026
 
 * This is Amazing Grace
   * 31 Oct 2026
